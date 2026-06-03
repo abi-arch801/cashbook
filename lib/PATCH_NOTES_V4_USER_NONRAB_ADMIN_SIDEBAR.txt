@@ -1,0 +1,18 @@
+PATCH V4 - User Non-RAB Request + Admin Sidebar Fix
+
+1. User/Staff UI
+- Menambahkan fitur Request Barang Luar RAB di UserRealisasiScreen.
+- Staff bisa memilih item RAB normal atau membuat request Non-RAB.
+- Request Non-RAB memiliki field Nama Barang, Satuan, Qty, Harga, Alasan, dan Upload Bukti dummy.
+- Request Non-RAB masuk ke AppDummyState.approvals dengan kodeItem kosong dan extraStatuses ['Non-RAB'].
+- Request Non-RAB tetap muncul di Home, Riwayat, Detail Pengajuan, dan Approval Admin.
+
+2. Admin Sidebar
+- Tombol sidebar tidak lagi berupa overlay global yang menimpa tulisan Dashboard.
+- Drawer tetap berada di AppShell.
+- Dashboard sekarang menerima callback onOpenDrawer dari AppShell.
+- Tombol menu di SliverAppBar Dashboard membuka drawer milik AppShell dengan benar.
+
+3. Catatan
+- Backend masih dummy state.
+- Upload bukti masih simulasi nama file.

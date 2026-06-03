@@ -1,5 +1,5 @@
+import 'package:cashbook_rab/admin/theme/app_theme.dart';
 import 'package:flutter/material.dart';
-import 'theme/app_theme.dart';
 import 'login_screen.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -126,7 +126,7 @@ class _SplashScreenState extends State<SplashScreen>
             height: 300,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              border: Border.all(color: Colors.white.withOpacity(0.06), width: 50),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.06), width: 50),
             ),
           ),
         ),
@@ -138,7 +138,7 @@ class _SplashScreenState extends State<SplashScreen>
             height: 240,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              border: Border.all(color: Colors.white.withOpacity(0.05), width: 40),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.05), width: 40),
             ),
           ),
         ),
@@ -157,12 +157,12 @@ class _SplashScreenState extends State<SplashScreen>
             width: 110,
             height: 110,
             decoration: BoxDecoration(
-              color: Colors.white.withOpacity(0.1),
+              color: Colors.white.withValues(alpha: 0.1),
               borderRadius: BorderRadius.circular(30),
-              border: Border.all(color: Colors.white.withOpacity(0.2), width: 1.5),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.2), width: 1.5),
               boxShadow: [
                 BoxShadow(
-                  color: AppColors.primaryLight.withOpacity(0.5),
+                  color: AppColors.primaryLight.withValues(alpha: 0.5),
                   blurRadius: 40,
                   spreadRadius: 0,
                 ),
@@ -214,9 +214,9 @@ class _SplashScreenState extends State<SplashScreen>
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
               decoration: BoxDecoration(
-                color: AppColors.primaryLight.withOpacity(0.2),
+                color: AppColors.primaryLight.withValues(alpha: 0.2),
                 borderRadius: BorderRadius.circular(20),
-                border: Border.all(color: Colors.white.withOpacity(0.1)),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
               ),
               child: const Text(
                 'ADMIN',
@@ -244,7 +244,7 @@ class _SplashScreenState extends State<SplashScreen>
           textAlign: TextAlign.center,
           style: TextStyle(
             fontSize: 13,
-            color: Colors.white.withOpacity(0.6),
+            color: Colors.white.withValues(alpha: 0.6),
             height: 1.5,
           ),
         ),
@@ -263,7 +263,7 @@ class _SplashScreenState extends State<SplashScreen>
               borderRadius: BorderRadius.circular(4),
               child: LinearProgressIndicator(
                 value: _progressValue.value,
-                backgroundColor: Colors.white.withOpacity(0.1),
+                backgroundColor: Colors.white.withValues(alpha: 0.1),
                 valueColor: const AlwaysStoppedAnimation<Color>(Color(0xFF90CAF9)),
                 minHeight: 3,
               ),
@@ -271,7 +271,7 @@ class _SplashScreenState extends State<SplashScreen>
             const SizedBox(height: 12),
             Text(
               _getLoadingText(_progressValue.value),
-              style: TextStyle(fontSize: 12, color: Colors.white.withOpacity(0.5)),
+              style: TextStyle(fontSize: 12, color: Colors.white.withValues(alpha: 0.5)),
             ),
           ],
         ),
@@ -289,7 +289,7 @@ class _SplashScreenState extends State<SplashScreen>
   Widget _buildVersion() {
     return Text(
       'v1.0.0 • CashBook RAB Systems',
-      style: TextStyle(fontSize: 11, color: Colors.white.withOpacity(0.3)),
+      style: TextStyle(fontSize: 11, color: Colors.white.withValues(alpha: 0.3)),
     );
   }
 }

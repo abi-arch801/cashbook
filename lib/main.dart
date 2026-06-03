@@ -1,17 +1,25 @@
+import 'package:cashbook_rab/admin/theme/app_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'theme/app_theme.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import 'splash_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
       statusBarColor: Colors.transparent,
       statusBarIconBrightness: Brightness.dark,
     ),
   );
-  runApp(const CashBookApp());
+
+  runApp(
+    const ProviderScope(
+      child: CashBookApp(),
+    ),
+  );
 }
 
 class CashBookApp extends StatelessWidget {
@@ -20,7 +28,7 @@ class CashBookApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'CashBook RAB Admin',
+      title: 'CashBook RAB Enterprise',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light,
       home: const SplashScreen(),

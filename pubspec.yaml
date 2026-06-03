@@ -1,29 +1,43 @@
 name: cashbook_rab
-description: CashBook RAB Admin - Kontrol cashflow, budget, dan pengeluaran dalam satu sistem.
+description: Enterprise RBAC CashBook RAB App with approval workflow, audit log, and real-time sync.
+publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: '>=3.2.0 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
+
+  # UI
   cupertino_icons: ^1.0.6
-  fl_chart: ^0.68.0
-  intl: ^0.19.0
   google_fonts: ^6.2.1
+  fl_chart: ^0.68.0
   animate_do: ^3.3.4
   shimmer: ^3.0.0
   percent_indicator: ^4.2.3
   badges: ^3.1.2
   data_table_2: ^2.5.12
+  intl: ^0.19.0
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^13.2.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+
   flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.4.0
 
 flutter:
   uses-material-design: true
+
   assets:
     - assets/images/
